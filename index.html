@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bilquis Naz Medical Center</title>
+  <style>
+    :root{--accent:#0b78d1;--muted:#666}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; color:#111}
+    header{background:linear-gradient(90deg,rgba(11,120,209,0.12),rgba(11,120,209,0.04));padding:28px 20px}
+    .container{max-width:1100px;margin:0 auto;padding:0 18px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:72px;height:72px;border-radius:12px;background:#f1f7fb;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent)}
+    h1{margin:0;font-size:22px}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    nav{margin-top:14px}
+    nav a{margin-right:12px;color:var(--accent);text-decoration:none;font-weight:600}
+
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:28px;align-items:start;padding:36px 0}
+    .card{background:white;border-radius:12px;box-shadow:0 8px 20px rgba(10,10,10,0.06);padding:18px}
+    .about h2{margin-top:0}
+    .quick{display:flex;flex-direction:column;gap:10px}
+    .map{height:260px;border-radius:10px;overflow:hidden}
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;background:var(--accent);color:white;text-decoration:none;font-weight:600}
+
+    .gallery{display:flex;gap:10px;margin-top:14px}
+    .gallery img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+    footer{padding:26px 0;color:var(--muted)}
+    @media(max-width:900px){.hero{grid-template-columns:1fr;}.map{height:200px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <div class="logo">BN</div>
+        <div>
+          <h1>Bilquis Naz Medical Center</h1>
+          <p class="lead">Shahrah-e-Jahangir Rd, Block 10, Gulberg Town, Karachi</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="card about">
+        <h2 id="about">About Bilquis Naz Medical Center</h2>
+        <p>Welcome to Bilquis Naz Medical Center — a patient-focused clinic offering general medical consultations, diagnostic support, and outpatient care. This template is pre-filled with the place name and address from your Google Maps link. Replace the text and images below with your own content and photos.</p>
+
+        <h3 id="services">Services</h3>
+        <ul>
+          <li>General Consultation</li>
+          <li>Minor Procedures & Wound Care</li>
+          <li>Diagnostic Tests & Referrals</li>
+        </ul>
+
+        <div style="margin-top:12px">
+          <a class="btn" href="https://maps.app.goo.gl/L1gLFDxJ3K94puhL7" target="_blank">Open on Google Maps</a>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card quick">
+          <strong>Contact</strong>
+          <div>Address: Shahrah-e-Jahangir Rd, Block 10, Gulberg Town, Karachi</div>
+          <div>Phone: <em>Add your phone number</em></div>
+          <div class="map">
+            <!-- Replace this image with your shop photo or a static map image -->
+            <a href="https://maps.app.goo.gl/L1gLFDxJ3K94puhL7" target="_blank">
+              <img src="https://via.placeholder.com/400x260?text=Map+or+Shop+Photo" alt="Map or shop photo" style="width:100%;height:100%;object-fit:cover">
+            </a>
+          </div>
+          <div style="margin-top:8px">
+            <a class="btn" href="#contact">Request Appointment</a>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="card" id="gallery">
+      <h3>Gallery</h3>
+      <p>Replace the sample images below with photographs of your shop, staff, equipment, or certifications.</p>
+      <div class="gallery">
+        <img src="https://via.placeholder.com/400x300?text=Photo+1" alt="Photo 1">
+        <img src="https://via.placeholder.com/400x300?text=Photo+2" alt="Photo 2">
+        <img src="https://via.placeholder.com/400x300?text=Photo+3" alt="Photo 3">
+      </div>
+    </section>
+
+    <section class="card" id="contact" style="margin-top:16px">
+      <h3>Contact & Location</h3>
+      <p>Use the form below to collect appointments. If you want a working contact form that emails you, you'll need hosting with server-side form handling or a service like Formspree/Netlify Forms.</p>
+
+      <form>
+        <label style="display:block;margin-bottom:6px">Name</label>
+        <input type="text" placeholder="Your name" style="width:100%;padding:10px;margin-bottom:8px;border-radius:6px;border:1px solid #ddd">
+        <label style="display:block;margin-bottom:6px">Phone / Email</label>
+        <input type="text" placeholder="Phone or email" style="width:100%;padding:10px;margin-bottom:8px;border-radius:6px;border:1px solid #ddd">
+        <label style="display:block;margin-bottom:6px">Message</label>
+        <textarea placeholder="How can we help?" style="width:100%;padding:10px;border-radius:6px;border:1px solid #ddd;min-height:100px"></textarea>
+        <div style="margin-top:10px">
+          <button class="btn" type="button">Send (non-functional)</button>
+        </div>
+      </form>
+
+      <div style="margin-top:12px;color:var(--muted)">
+        <strong>Map link:</strong> <a href="https://maps.app.goo.gl/L1gLFDxJ3K94puhL7" target="_blank">Open in Google Maps</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div class="brand card" style="margin-top:18px;justify-content:space-between;align-items:center">
+      <div>© <span id="year"></span> Bilquis Naz Medical Center</div>
+      <div style="font-size:13px;color:var(--muted)">Built from a lightweight template — replace images & text with yours.</div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
